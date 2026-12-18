@@ -2,7 +2,7 @@
 
 ## About This Repository
 
-This repository contains the assignments and practical exercises completed as part of the Hexaware Python training program from Day 12 to Day 19.
+This repository contains the assignments and practical exercises completed as part of the Hexaware Python training program from Day 11 to Day 18.
 
 The main goal of these assignments is to understand Python programming concepts through hands-on practice and improve problem-solving and coding skills.
 
